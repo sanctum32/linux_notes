@@ -1,5 +1,7 @@
 ** Packages for C++, python, php and qt **
+
 sudo dnf group install "Development Tools"
+
 sudo dnf install \
     kdevelop \
     kdevelop-python \
