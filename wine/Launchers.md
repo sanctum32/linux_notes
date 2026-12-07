@@ -3,3 +3,5 @@ Launchers contains specific installation/runtime scripts for applications, games
 - Bottles - https://usebottles.com/
 - Lutris - https://lutris.net/
 - PlayOnLinux - https://www.playonlinux.com/en/
+- Heroic Games Launcher - https://heroicgameslauncher.com/
+- Crossover - https://www.codeweavers.com/crossover
