@@ -42,5 +42,5 @@
     qt6-qtimageformats \
     qt6-qtbase-mysql \
     qt6-qtbase-postgresql \
-    pkgconf-pkg-config```
-                 
+    pkgconf-pkg-config
+```
