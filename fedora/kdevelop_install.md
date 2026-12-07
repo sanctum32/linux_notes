@@ -45,3 +45,6 @@
     qt6-qtbase-postgresql \
     pkgconf-pkg-config
 ```
+*** Note for C++ ***
+
+-DCMAKE_EXPORT_COMPILE_COMMANDS=1 must be enabled for cmake projects, for better C++ parsing
