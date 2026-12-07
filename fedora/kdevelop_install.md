@@ -1,6 +1,7 @@
 ** Packages for C++, python, php and qt **
 
-```sudo dnf install \
+```
+    sudo dnf install \
     kdevelop \
     kdevelop-python \
     kdevelop-php \
