@@ -1,8 +1,6 @@
 ** Packages for C++, python, php and qt **
 
-sudo dnf group install "Development Tools"
-
-sudo dnf install \
+```sudo dnf install \
     kdevelop \
     kdevelop-python \
     kdevelop-php \
@@ -44,5 +42,5 @@ sudo dnf install \
     qt6-qtimageformats \
     qt6-qtbase-mysql \
     qt6-qtbase-postgresql \
-    pkgconf-pkg-config
+    pkgconf-pkg-config```
                  
